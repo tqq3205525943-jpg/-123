@@ -1,0 +1,870 @@
+[
+  {
+    "key": "case1",
+    "title": "从卡莱尔的机器批判到制造联盟的标准化之争",
+    "direction": "从手工艺理想到工业化与标准化的设计思想演变",
+    "nodes": [
+      {
+        "id": "persons:thomas-carlyle",
+        "title": "托马斯·卡莱尔（Thomas Carlyle）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "设计思想",
+        "subtheme": "工艺美术运动"
+      },
+      {
+        "id": "persons:john-ruskin",
+        "title": "约翰·拉斯金（John Ruskin）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "设计思想",
+        "subtheme": "工艺美术运动"
+      },
+      {
+        "id": "cultures:arts-and-crafts-movement",
+        "title": "工艺美术运动（Arts and Crafts movement）",
+        "type": "culture",
+        "type_zh": "文化",
+        "dimension": "设计思想",
+        "subtheme": "工艺美术运动"
+      },
+      {
+        "id": "persons:william-morris",
+        "title": "威廉·莫里斯（William Morris）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "工艺美术运动"
+      },
+      {
+        "id": "institutions:morris-and-co",
+        "title": "莫里斯公司（Morris & Co.）",
+        "type": "institution",
+        "type_zh": "机构",
+        "dimension": "人物与机构",
+        "subtheme": "工艺美术运动"
+      },
+      {
+        "id": "institutions:kelmscott-press",
+        "title": "凯尔姆斯哥特印刷厂（Kelmscott Press）",
+        "type": "institution",
+        "type_zh": "机构",
+        "dimension": "人物与机构",
+        "subtheme": "工艺美术运动"
+      },
+      {
+        "id": "concepts:zh-b53ef525c5",
+        "title": "制造联盟的艺术工业联合纲领",
+        "type": "concept",
+        "type_zh": "观念",
+        "dimension": "设计思想",
+        "subtheme": "德意志制造联盟"
+      },
+      {
+        "id": "institutions:deutscher-werkbund",
+        "title": "德意志制造联盟（Deutscher Werkbund）",
+        "type": "institution",
+        "type_zh": "机构",
+        "dimension": "人物与机构",
+        "subtheme": "德意志制造联盟"
+      },
+      {
+        "id": "persons:hermann-muthesius",
+        "title": "赫尔曼·穆特修斯（Hermann Muthesius）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "德意志制造联盟"
+      },
+      {
+        "id": "persons:henry-van-de-velde",
+        "title": "亨利·凡·德·维尔德（Henry van de Velde）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "新艺术运动"
+      }
+    ],
+    "edges": [
+      {
+        "source": "persons:thomas-carlyle",
+        "target": "persons:john-ruskin",
+        "type": "influenced",
+        "type_zh": "影响",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G01）",
+        "class": "human",
+        "review": "G01",
+        "evidence": {
+          "chapter": "第10章 手工艺理想与艺术运动：英国及其他地区",
+          "line": 9,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "cultures:arts-and-crafts-movement",
+        "target": "persons:john-ruskin",
+        "type": "associated_person",
+        "type_zh": "关联人物",
+        "status": "evidence_backed_relation",
+        "status_label": "原有证据支持",
+        "class": "existing",
+        "review": null,
+        "evidence": {
+          "chapter": "第10章手工艺理想与艺术运动：英国及其他地区",
+          "line": 9,
+          "note": "ch10 L9"
+        }
+      },
+      {
+        "source": "cultures:arts-and-crafts-movement",
+        "target": "persons:william-morris",
+        "type": "associated_person",
+        "type_zh": "关联人物",
+        "status": "evidence_backed_relation",
+        "status_label": "原有证据支持",
+        "class": "existing",
+        "review": null,
+        "evidence": {
+          "chapter": "第10章手工艺理想与艺术运动：英国及其他地区",
+          "line": 41,
+          "note": "ch10 L41"
+        }
+      },
+      {
+        "source": "persons:william-morris",
+        "target": "persons:john-ruskin",
+        "type": "influenced_by",
+        "type_zh": "受…影响",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G03）",
+        "class": "human",
+        "review": "G03",
+        "evidence": {
+          "chapter": "4个人附记",
+          "line": 69,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:william-morris",
+        "target": "institutions:morris-and-co",
+        "type": "founded",
+        "type_zh": "创立",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G04）",
+        "class": "human",
+        "review": "G04",
+        "evidence": {
+          "chapter": "第10章 手工艺理想与艺术运动：英国及其他地区",
+          "line": 45,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:william-morris",
+        "target": "institutions:kelmscott-press",
+        "type": "founded",
+        "type_zh": "创立",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G05）",
+        "class": "human",
+        "review": "G05",
+        "evidence": {
+          "chapter": "第10章 手工艺理想与艺术运动：英国及其他地区",
+          "line": 260,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "concepts:zh-b53ef525c5",
+        "target": "institutions:deutscher-werkbund",
+        "type": "program_of",
+        "type_zh": "是…的纲领",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G06）",
+        "class": "human",
+        "review": "G06",
+        "evidence": {
+          "chapter": "第17章 欧美现代设计",
+          "line": 127,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "concepts:zh-b53ef525c5",
+        "target": "persons:hermann-muthesius",
+        "type": "initiated_by",
+        "type_zh": "由…倡议",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G07）",
+        "class": "human",
+        "review": "G07",
+        "evidence": {
+          "chapter": "第17章 欧美现代设计",
+          "line": 127,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:henry-van-de-velde",
+        "target": "persons:hermann-muthesius",
+        "type": "debated_with",
+        "type_zh": "与…争论",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G08）",
+        "class": "human",
+        "review": "G08",
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 17,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:hermann-muthesius",
+        "target": "institutions:deutscher-werkbund",
+        "type": "member_of",
+        "type_zh": "成员",
+        "status": "evidence_backed_relation",
+        "status_label": "原有证据支持",
+        "class": "existing",
+        "review": null,
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 17,
+          "note": "制造联盟领袖，1914 年标准化辩论一方；受普鲁士贸易局派遣考察英国，著《英国的房子》并推动德意志制造联盟；身份是官员与研究者，归 scholar。；制造联盟领导者，著《英国之家》，1914 年提出标准化/类型化主张。"
+        }
+      }
+    ],
+    "missing_links": [
+      {
+        "source": "persons:william-morris",
+        "target": "persons:hermann-muthesius",
+        "label": "待补：英国工艺美术→德国制造联盟"
+      }
+    ],
+    "counts": {
+      "human": 7,
+      "existing": 3,
+      "auto": 0,
+      "candidate": 0
+    }
+  },
+  {
+    "key": "case2",
+    "title": "从莫里斯公司到包豪斯：设计教育的制度化路径",
+    "direction": "设计人物与设计机构之间的传播及制度联系",
+    "nodes": [
+      {
+        "id": "persons:william-morris",
+        "title": "威廉·莫里斯（William Morris）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "工艺美术运动"
+      },
+      {
+        "id": "institutions:morris-and-co",
+        "title": "莫里斯公司（Morris & Co.）",
+        "type": "institution",
+        "type_zh": "机构",
+        "dimension": "人物与机构",
+        "subtheme": "工艺美术运动"
+      },
+      {
+        "id": "persons:c-r-ashbee",
+        "title": "查尔斯·罗伯特·阿什比（C. R. Ashbee）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "工艺美术运动"
+      },
+      {
+        "id": "institutions:guild-and-school-of-handicraft",
+        "title": "手工艺行会与学校（Guild and School of Handicraft）",
+        "type": "institution",
+        "type_zh": "机构",
+        "dimension": "人物与机构",
+        "subtheme": "工艺美术运动"
+      },
+      {
+        "id": "persons:henry-van-de-velde",
+        "title": "亨利·凡·德·维尔德（Henry van de Velde）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "新艺术运动"
+      },
+      {
+        "id": "institutions:zh-9e243f0fe4",
+        "title": "魏玛工艺美术学校",
+        "type": "institution",
+        "type_zh": "机构",
+        "dimension": "人物与机构",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "institutions:bauhaus",
+        "title": "包豪斯（Bauhaus）",
+        "type": "institution",
+        "type_zh": "机构",
+        "dimension": "人物与机构",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "persons:walter-gropius",
+        "title": "沃尔特·格罗皮乌斯（Walter Gropius）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "persons:peter-behrens-2",
+        "title": "彼得·贝伦斯（Peter Behrens）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "德意志制造联盟"
+      },
+      {
+        "id": "institutions:aeg",
+        "title": "德国通用电力公司（AEG）",
+        "type": "institution",
+        "type_zh": "机构",
+        "dimension": "人物与机构",
+        "subtheme": "德意志制造联盟"
+      },
+      {
+        "id": "institutions:deutscher-werkbund",
+        "title": "德意志制造联盟（Deutscher Werkbund）",
+        "type": "institution",
+        "type_zh": "机构",
+        "dimension": "人物与机构",
+        "subtheme": "德意志制造联盟"
+      },
+      {
+        "id": "persons:hermann-muthesius",
+        "title": "赫尔曼·穆特修斯（Hermann Muthesius）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "德意志制造联盟"
+      },
+      {
+        "id": "persons:johannes-itten-2",
+        "title": "约翰·伊顿（Johannes Itten）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "persons:l-szl-moholy-nagy",
+        "title": "拉兹洛·莫霍利·纳吉（László Moholy-Nagy）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "包豪斯"
+      }
+    ],
+    "edges": [
+      {
+        "source": "persons:william-morris",
+        "target": "institutions:morris-and-co",
+        "type": "founded",
+        "type_zh": "创立",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G04）",
+        "class": "human",
+        "review": "G04",
+        "evidence": {
+          "chapter": "第10章 手工艺理想与艺术运动：英国及其他地区",
+          "line": 45,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:c-r-ashbee",
+        "target": "institutions:guild-and-school-of-handicraft",
+        "type": "associated_institution",
+        "type_zh": "关联机构",
+        "status": "evidence_backed_relation",
+        "status_label": "原有证据支持",
+        "class": "existing",
+        "review": null,
+        "evidence": {
+          "chapter": "第10章手工艺理想与艺术运动",
+          "line": 193,
+          "note": "建筑师训练出身，创办手工艺行会与学校并组织生产；以行会实践为主，归 architect。"
+        }
+      },
+      {
+        "source": "persons:henry-van-de-velde",
+        "target": "institutions:zh-9e243f0fe4",
+        "type": "founded",
+        "type_zh": "创立",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G09）",
+        "class": "human",
+        "review": "G09",
+        "evidence": {
+          "chapter": "第24章西欧与南欧",
+          "line": 322,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "institutions:zh-9e243f0fe4",
+        "target": "institutions:bauhaus",
+        "type": "predecessor_of",
+        "type_zh": "前身",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G10）",
+        "class": "human",
+        "review": "G10",
+        "evidence": {
+          "chapter": "第24章西欧与南欧",
+          "line": 322,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:walter-gropius",
+        "target": "institutions:bauhaus",
+        "type": "director_of",
+        "type_zh": "任校长/主管",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G14）",
+        "class": "human",
+        "review": "G14",
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 23,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:walter-gropius",
+        "target": "persons:peter-behrens-2",
+        "type": "worked_under",
+        "type_zh": "任职于",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G11）",
+        "class": "human",
+        "review": "G11",
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 23,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:peter-behrens-2",
+        "target": "institutions:aeg",
+        "type": "art_director_of",
+        "type_zh": "任…艺术总监",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G13）",
+        "class": "human",
+        "review": "G13",
+        "evidence": {
+          "chapter": "第17章 欧美现代设计",
+          "line": 151,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:walter-gropius",
+        "target": "institutions:deutscher-werkbund",
+        "type": "member_of",
+        "type_zh": "成员",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G12）",
+        "class": "human",
+        "review": "G12",
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 23,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:hermann-muthesius",
+        "target": "institutions:deutscher-werkbund",
+        "type": "member_of",
+        "type_zh": "成员",
+        "status": "evidence_backed_relation",
+        "status_label": "原有证据支持",
+        "class": "existing",
+        "review": null,
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 17,
+          "note": "制造联盟领袖，1914 年标准化辩论一方；受普鲁士贸易局派遣考察英国，著《英国的房子》并推动德意志制造联盟；身份是官员与研究者，归 scholar。；制造联盟领导者，著《英国之家》，1914 年提出标准化/类型化主张。"
+        }
+      },
+      {
+        "source": "persons:johannes-itten-2",
+        "target": "institutions:bauhaus",
+        "type": "faculty_of",
+        "type_zh": "任教于",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G16）",
+        "class": "human",
+        "review": "G16",
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 119,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:l-szl-moholy-nagy",
+        "target": "institutions:bauhaus",
+        "type": "faculty_of",
+        "type_zh": "任教于",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G17）",
+        "class": "human",
+        "review": "G17",
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 137,
+          "note": "人工审核通过"
+        }
+      }
+    ],
+    "missing_links": [
+      {
+        "source": "institutions:guild-and-school-of-handicraft",
+        "target": "institutions:zh-9e243f0fe4",
+        "label": "待补：英国行会/学校→魏玛学校"
+      }
+    ],
+    "counts": {
+      "human": 9,
+      "existing": 2,
+      "auto": 0,
+      "candidate": 0
+    }
+  },
+  {
+    "key": "case3",
+    "title": "从 AEG 艺术总监到包豪斯工作室：理念—建筑—产品的转化链",
+    "direction": "设计思想向设计作品、生产实践与教育体系的转化",
+    "nodes": [
+      {
+        "id": "persons:peter-behrens-2",
+        "title": "彼得·贝伦斯（Peter Behrens）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "德意志制造联盟"
+      },
+      {
+        "id": "institutions:aeg",
+        "title": "德国通用电力公司（AEG）",
+        "type": "institution",
+        "type_zh": "机构",
+        "dimension": "人物与机构",
+        "subtheme": "德意志制造联盟"
+      },
+      {
+        "id": "persons:walter-gropius",
+        "title": "沃尔特·格罗皮乌斯（Walter Gropius）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "institutions:bauhaus",
+        "title": "包豪斯（Bauhaus）",
+        "type": "institution",
+        "type_zh": "机构",
+        "dimension": "人物与机构",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "buildings:dessau-bauhaus",
+        "title": "德绍包豪斯校舍（Dessau Bauhaus Building）",
+        "type": "building",
+        "type_zh": "建筑",
+        "dimension": "设计实践",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "persons:johannes-itten-2",
+        "title": "约翰·伊顿（Johannes Itten）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "persons:l-szl-moholy-nagy",
+        "title": "拉兹洛·莫霍利·纳吉（László Moholy-Nagy）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "persons:marcel-breuer",
+        "title": "马塞尔·布劳耶（Marcel Breuer）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "works:wassily-chair",
+        "title": "瓦西里椅（Wassily chair）",
+        "type": "work",
+        "type_zh": "作品",
+        "dimension": "设计实践",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "persons:marianne-brandt",
+        "title": "玛瑞安·布兰德（Marianne Brandt）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "works:kandem-lamp",
+        "title": "康登台灯（Kandem lamp）",
+        "type": "work",
+        "type_zh": "作品",
+        "dimension": "设计实践",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "persons:grete-sch-tte-lihotzky",
+        "title": "格蕾特·许特·利霍茨基（Grete Schütte-Lihotzky）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "works:frankfurt-kitchen",
+        "title": "法兰克福厨房（Frankfurt Kitchen）",
+        "type": "work",
+        "type_zh": "作品",
+        "dimension": "设计实践",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "persons:mies-van-der-rohe-2",
+        "title": "密斯·凡·德·罗（Mies van der Rohe）",
+        "type": "person",
+        "type_zh": "人物",
+        "dimension": "人物与机构",
+        "subtheme": "包豪斯"
+      },
+      {
+        "id": "buildings:german-pavilion",
+        "title": "巴塞罗那德国馆（German Pavilion）",
+        "type": "building",
+        "type_zh": "建筑",
+        "dimension": "设计实践",
+        "subtheme": "包豪斯"
+      }
+    ],
+    "edges": [
+      {
+        "source": "persons:peter-behrens-2",
+        "target": "institutions:aeg",
+        "type": "art_director_of",
+        "type_zh": "任…艺术总监",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G13）",
+        "class": "human",
+        "review": "G13",
+        "evidence": {
+          "chapter": "第17章 欧美现代设计",
+          "line": 151,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:walter-gropius",
+        "target": "persons:peter-behrens-2",
+        "type": "worked_under",
+        "type_zh": "任职于",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G11）",
+        "class": "human",
+        "review": "G11",
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 23,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:walter-gropius",
+        "target": "institutions:bauhaus",
+        "type": "director_of",
+        "type_zh": "任校长/主管",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G14）",
+        "class": "human",
+        "review": "G14",
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 23,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:walter-gropius",
+        "target": "buildings:dessau-bauhaus",
+        "type": "designed",
+        "type_zh": "设计",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G15）",
+        "class": "human",
+        "review": "G15",
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 235,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:johannes-itten-2",
+        "target": "institutions:bauhaus",
+        "type": "faculty_of",
+        "type_zh": "任教于",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G16）",
+        "class": "human",
+        "review": "G16",
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 119,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:l-szl-moholy-nagy",
+        "target": "institutions:bauhaus",
+        "type": "faculty_of",
+        "type_zh": "任教于",
+        "status": "evidence_backed_relation",
+        "status_label": "人工确认（G17）",
+        "class": "human",
+        "review": "G17",
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 137,
+          "note": "人工审核通过"
+        }
+      },
+      {
+        "source": "persons:marcel-breuer",
+        "target": "works:wassily-chair",
+        "type": "creator_of",
+        "type_zh": "创作",
+        "status": "evidence_backed_relation",
+        "status_label": "原有证据支持",
+        "class": "existing",
+        "review": null,
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 150,
+          "note": "家具工作室导师，瓦西里椅与钢管家具；Isokon 首席设计师，胶合板长椅"
+        }
+      },
+      {
+        "source": "persons:marianne-brandt",
+        "target": "works:kandem-lamp",
+        "type": "creator_of",
+        "type_zh": "创作",
+        "status": "evidence_backed_relation",
+        "status_label": "原有证据支持",
+        "class": "existing",
+        "review": null,
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 139,
+          "note": "金属工作室女设计师，康登台灯"
+        }
+      },
+      {
+        "source": "persons:grete-sch-tte-lihotzky",
+        "target": "works:frankfurt-kitchen",
+        "type": "creator_of",
+        "type_zh": "创作",
+        "status": "evidence_backed_relation",
+        "status_label": "原有证据支持",
+        "class": "existing",
+        "review": null,
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 319,
+          "note": "法兰克福厨房设计师"
+        }
+      },
+      {
+        "source": "persons:mies-van-der-rohe-2",
+        "target": "institutions:bauhaus",
+        "type": "associated_institution",
+        "type_zh": "关联机构",
+        "status": "evidence_backed_relation",
+        "status_label": "原有证据支持",
+        "class": "existing",
+        "review": null,
+        "evidence": {
+          "chapter": "第21章魏玛德国",
+          "line": 283,
+          "note": "包豪斯最后一任校长，MR10 与巴塞罗那椅"
+        }
+      },
+      {
+        "source": "buildings:german-pavilion",
+        "target": "persons:mies-van-der-rohe-2",
+        "type": "designed",
+        "type_zh": "设计",
+        "status": "candidate",
+        "status_label": "候选",
+        "class": "candidate",
+        "review": null,
+        "evidence": {
+          "chapter": "第24章西欧与南欧",
+          "line": 594,
+          "note": "人工审核通过"
+        }
+      }
+    ],
+    "missing_links": [
+      {
+        "source": "institutions:bauhaus",
+        "target": "persons:marcel-breuer",
+        "label": "待补：包豪斯→布劳耶"
+      },
+      {
+        "source": "institutions:bauhaus",
+        "target": "persons:marianne-brandt",
+        "label": "待补：包豪斯→布兰德"
+      },
+      {
+        "source": "institutions:bauhaus",
+        "target": "persons:grete-sch-tte-lihotzky",
+        "label": "待补：包豪斯→许特-利霍茨基"
+      }
+    ],
+    "counts": {
+      "human": 6,
+      "existing": 4,
+      "auto": 0,
+      "candidate": 1
+    }
+  }
+]
