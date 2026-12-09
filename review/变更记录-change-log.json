@@ -1,0 +1,268 @@
+{
+  "version": "review-applied",
+  "generated_at": "2026-12-09T06:22:59+00:00",
+  "applied": [
+    {
+      "op": "refine",
+      "source": "persons:thomas-carlyle",
+      "target": "persons:john-ruskin",
+      "old": "associated_person",
+      "new": "influenced",
+      "status": "evidence_backed_relation"
+    },
+    {
+      "op": "refine",
+      "source": "concepts:zh-85ff7536a3",
+      "target": "persons:john-ruskin",
+      "old": "associated_person",
+      "new": "critiqued_by",
+      "status": "evidence_backed_relation"
+    },
+    {
+      "op": "refine",
+      "source": "persons:william-morris",
+      "target": "persons:john-ruskin",
+      "old": "associated_person",
+      "new": "influenced_by",
+      "status": "evidence_backed_relation"
+    },
+    {
+      "op": "refine",
+      "source": "persons:william-morris",
+      "target": "institutions:morris-and-co",
+      "old": "associated_institution",
+      "new": "founded",
+      "status": null
+    },
+    {
+      "op": "refine",
+      "source": "persons:william-morris",
+      "target": "institutions:kelmscott-press",
+      "old": "associated_institution",
+      "new": "founded",
+      "status": null
+    },
+    {
+      "op": "refine",
+      "source": "concepts:zh-b53ef525c5",
+      "target": "institutions:deutscher-werkbund",
+      "old": "associated_institution",
+      "new": "program_of",
+      "status": "evidence_backed_relation"
+    },
+    {
+      "op": "refine",
+      "source": "concepts:zh-b53ef525c5",
+      "target": "persons:hermann-muthesius",
+      "old": "associated_person",
+      "new": "initiated_by",
+      "status": "evidence_backed_relation"
+    },
+    {
+      "op": "refine",
+      "source": "persons:henry-van-de-velde",
+      "target": "persons:hermann-muthesius",
+      "old": "associated_person",
+      "new": "debated_with",
+      "status": "evidence_backed_relation"
+    },
+    {
+      "op": "refine",
+      "source": "persons:henry-van-de-velde",
+      "target": "institutions:zh-9e243f0fe4",
+      "old": "associated_institution",
+      "new": "founded",
+      "status": null
+    },
+    {
+      "op": "refine",
+      "source": "institutions:zh-9e243f0fe4",
+      "target": "institutions:bauhaus",
+      "old": "associated_institution",
+      "new": "predecessor_of",
+      "status": "evidence_backed_relation"
+    },
+    {
+      "op": "remove",
+      "source": "persons:peter-behrens-2",
+      "target": "persons:walter-gropius",
+      "type": "associated_person"
+    },
+    {
+      "op": "add",
+      "source": "persons:walter-gropius",
+      "target": "persons:peter-behrens-2",
+      "type": "worked_under",
+      "status": "evidence_backed_relation"
+    },
+    {
+      "op": "add",
+      "source": "persons:walter-gropius",
+      "target": "institutions:deutscher-werkbund",
+      "type": "member_of",
+      "status": "evidence_backed_relation"
+    },
+    {
+      "op": "refine",
+      "source": "persons:peter-behrens-2",
+      "target": "institutions:aeg",
+      "old": "associated_institution",
+      "new": "art_director_of",
+      "status": null
+    },
+    {
+      "op": "refine",
+      "source": "persons:walter-gropius",
+      "target": "institutions:bauhaus",
+      "old": "member_of",
+      "new": "director_of",
+      "status": null
+    },
+    {
+      "op": "add",
+      "source": "persons:walter-gropius",
+      "target": "buildings:dessau-bauhaus",
+      "type": "designed",
+      "status": "evidence_backed_relation"
+    },
+    {
+      "op": "refine",
+      "source": "persons:johannes-itten-2",
+      "target": "institutions:bauhaus",
+      "old": "associated_institution",
+      "new": "faculty_of",
+      "status": null
+    },
+    {
+      "op": "refine",
+      "source": "persons:l-szl-moholy-nagy",
+      "target": "institutions:bauhaus",
+      "old": "associated_institution",
+      "new": "faculty_of",
+      "status": null
+    },
+    {
+      "op": "remove",
+      "source": "institutions:deutscher-werkbund",
+      "target": "institutions:zh-9e243f0fe4",
+      "type": "associated_institution"
+    },
+    {
+      "op": "remove",
+      "source": "persons:peter-behrens-2",
+      "target": "institutions:bauhaus",
+      "type": "associated_institution"
+    },
+    {
+      "op": "remove",
+      "source": "persons:william-morris",
+      "target": "persons:walter-gropius",
+      "type": "associated_person"
+    },
+    {
+      "op": "remove",
+      "source": "terms:mechanical-age",
+      "target": "persons:john-ruskin",
+      "type": "associated_person"
+    },
+    {
+      "op": "remove",
+      "source": "events:zh-73813b07dc",
+      "target": "persons:johannes-itten-2",
+      "type": "associated_person"
+    },
+    {
+      "op": "remove",
+      "source": "cultures:art-nouveau",
+      "target": "institutions:deutscher-werkbund",
+      "type": "associated_institution"
+    },
+    {
+      "op": "remove",
+      "source": "cultures:art-nouveau",
+      "target": "institutions:zh-9e243f0fe4",
+      "type": "associated_institution"
+    },
+    {
+      "op": "remove",
+      "source": "publications:signs-of-the-times",
+      "target": "persons:john-ruskin",
+      "type": "authored_by"
+    },
+    {
+      "op": "evidence",
+      "source": "events:zh-73813b07dc",
+      "target": "institutions:bauhaus",
+      "type": "hosted_by",
+      "evidence": "第21章魏玛德国 L158"
+    },
+    {
+      "op": "refine",
+      "source": "persons:lilly-reich",
+      "target": "persons:mies-van-der-rohe-2",
+      "old": "associated_person",
+      "new": "worked_under",
+      "status": null
+    },
+    {
+      "op": "refine",
+      "source": "buildings:german-pavilion",
+      "target": "persons:mies-van-der-rohe-2",
+      "old": "created_by",
+      "new": "designed",
+      "status": null
+    },
+    {
+      "op": "refine",
+      "source": "buildings:h-tel-tassel",
+      "target": "persons:victor-horta",
+      "old": "created_by",
+      "new": "designed",
+      "status": null
+    },
+    {
+      "op": "refine",
+      "source": "buildings:red-house",
+      "target": "persons:philip-webb",
+      "old": "created_by",
+      "new": "designed",
+      "status": null
+    },
+    {
+      "op": "add_node",
+      "id": "persons:paul-klee",
+      "title": "保罗·克利（Paul Klee）"
+    },
+    {
+      "op": "add_node",
+      "id": "persons:oskar-schlemmer",
+      "title": "奥斯卡·施莱默（Oskar Schlemmer）"
+    },
+    {
+      "op": "add_node",
+      "id": "persons:georg-muche",
+      "title": "乔格·穆赫（Georg Muche）"
+    },
+    {
+      "op": "add_node",
+      "id": "persons:gunta-stolzl",
+      "title": "根塔·斯托尔兹（Gunta Stölzl）"
+    },
+    {
+      "op": "add_node",
+      "id": "buildings:dessau-bauhaus",
+      "title": "德绍包豪斯校舍（Dessau Bauhaus Building）"
+    },
+    {
+      "op": "add_node",
+      "id": "works:mr10",
+      "title": "MR10 型悬臂钢管椅（MR10 cantilever chair）"
+    }
+  ],
+  "decisions": {
+    "同意修改": 43,
+    "不同意修改": 2,
+    "暂缓处理": 2
+  },
+  "note": "只应用「同意修改」的事项；不同意与暂缓事项保持不变。"
+}
