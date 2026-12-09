@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-12-09",
+  "generated_from": [
+    "data/总知识库-3350-3190.json",
+    "data/专题知识库-316-153.json",
+    "review/18-重点人工审核清单-已填写.csv"
+  ],
+  "total": {
+    "nodes": 3350,
+    "links": 3190,
+    "by_type": {
+      "person": 935,
+      "family": 8,
+      "institution": 373,
+      "political-entity": 96,
+      "civilization": 22,
+      "culture": 145,
+      "place": 212,
+      "building": 112,
+      "work": 369,
+      "publication": 244,
+      "archive": 31,
+      "term": 284,
+      "concept": 160,
+      "event": 210,
+      "procedure": 149
+    },
+    "by_status": {
+      "candidate": 2780,
+      "evidence_backed_relation": 343,
+      "auto_validated": 67
+    }
+  },
+  "topic": {
+    "nodes": 316,
+    "links": 153,
+    "by_type": {
+      "person": 88,
+      "concept": 39,
+      "institution": 38,
+      "publication": 28,
+      "event": 24,
+      "term": 24,
+      "work": 24,
+      "building": 20,
+      "culture": 19,
+      "procedure": 10,
+      "archive": 2
+    },
+    "by_dimension": {
+      "历史背景": 75,
+      "设计思想": 54,
+      "人物与机构": 90,
+      "设计实践": 62,
+      "思想传播与转化": 35
+    },
+    "by_status": {
+      "candidate": 79,
+      "evidence_backed_relation": 67,
+      "auto_validated": 7
+    },
+    "source_chapters": 24
+  },
+  "review": {
+    "total": 47,
+    "decisions": {
+      "同意修改": 43,
+      "不同意修改": 2,
+      "暂缓处理": 2
+    },
+    "sections": {
+      "重点知识关系": 17,
+      "相关实体合并": 8,
+      "相关关系删除": 10,
+      "相关新增知识元": 6,
+      "潜在问题复核": 6
+    }
+  }
+}

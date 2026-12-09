@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "title": "《世界设计史》专题引用来源",
+    "literature": "《世界设计史》",
+    "literature_count": 1,
+    "total_chapters": 27,
+    "cited_chapters": 24,
+    "supplementary_sources": 1,
+    "statistics": "最终审核后：316 个知识元 / 153 条关系",
+    "note": "知识元按来源章节计次，可跨章；关系按证据章节计数；行号范围为该章最小与最大引用行号。",
+    "generated_at": "2026-12-09",
+    "chapter_relations": 152
+  },
+  "chapters": [
+    {
+      "chapter": "第1章史前时代",
+      "kus": 1,
+      "relations": 0,
+      "line_range": "L83–L83",
+      "doc_id": "world-design-history-ch1",
+      "file": "5第1章史前时代.md"
+    },
+    {
+      "chapter": "第4章 中世纪欧洲和伊斯兰世界",
+      "kus": 2,
+      "relations": 0,
+      "line_range": "L94–L94",
+      "doc_id": "world-design-history-ch4",
+      "file": "第4章 中世纪欧洲和伊斯兰世界.md"
+    },
+    {
+      "chapter": "第5章亚洲、非洲和美洲",
+      "kus": 3,
+      "relations": 0,
+      "line_range": "L19–L27",
+      "doc_id": "world-design-history-ch5",
+      "file": "第5章亚洲、非洲和美洲.md"
+    },
+    {
+      "chapter": "第6章 欧洲文艺复兴与奥斯曼帝国",
+      "kus": 1,
+      "relations": 0,
+      "line_range": "L31–L31",
+      "doc_id": "world-design-history-ch6",
+      "file": "第6章 欧洲文艺复兴与奥斯曼帝国.md"
+    },
+    {
+      "chapter": "第8章 欧洲与美国的工业革命",
+      "kus": 27,
+      "relations": 5,
+      "line_range": "L5–L660",
+      "doc_id": "world-design-history-ch8",
+      "file": "第8章 欧洲与美国的工业革命.md"
+    },
+    {
+      "chapter": "第9章博览会时代：英国",
+      "kus": 28,
+      "relations": 15,
+      "line_range": "L7–L179",
+      "doc_id": "world-design-history-ch9",
+      "file": "第9章博览会时代：英国.md"
+    },
+    {
+      "chapter": "第10章手工艺理想与艺术运动：英国及其他地区",
+      "kus": 72,
+      "relations": 37,
+      "line_range": "L5–L331",
+      "doc_id": "world-design-history-ch10",
+      "file": "第10章手工艺理想与艺术运动：英国及其他地区.md"
+    },
+    {
+      "chapter": "第11章 博览会时代：英国之外的欧洲",
+      "kus": 12,
+      "relations": 4,
+      "line_range": "L7–L168",
+      "doc_id": "world-design-history-ch11",
+      "file": "第11章 博览会时代：英国之外的欧洲.md"
+    },
+    {
+      "chapter": "第12章 新艺术和装饰的冲动",
+      "kus": 55,
+      "relations": 35,
+      "line_range": "L7–L554",
+      "doc_id": "world-design-history-ch12",
+      "file": "第12章 新艺术和装饰的冲动.md"
+    },
+    {
+      "chapter": "第13章美国",
+      "kus": 18,
+      "relations": 5,
+      "line_range": "L48–L444",
+      "doc_id": "world-design-history-ch13",
+      "file": "第13章美国.md"
+    },
+    {
+      "chapter": "第14章 加拿大、澳大利亚和新西兰",
+      "kus": 3,
+      "relations": 0,
+      "line_range": "L74–L175",
+      "doc_id": "world-design-history-ch14",
+      "file": "第14章 加拿大、澳大利亚和新西兰.md"
+    },
+    {
+      "chapter": "第15章其他各个地区的初步工业化",
+      "kus": 4,
+      "relations": 0,
+      "line_range": "L240–L496",
+      "doc_id": "world-design-history-ch15",
+      "file": "第15章其他各个地区的初步工业化.md"
+    },
+    {
+      "chapter": "第16章亚非地区及前工业化国家",
+      "kus": 10,
+      "relations": 1,
+      "line_range": "L13–L142",
+      "doc_id": "world-design-history-ch16",
+      "file": "第16章亚非地区及前工业化国家.md"
+    },
+    {
+      "chapter": "第17章 欧美现代设计",
+      "kus": 34,
+      "relations": 12,
+      "line_range": "L13–L472",
+      "doc_id": "world-design-history-ch17",
+      "file": "第17章 欧美现代设计.md"
+    },
+    {
+      "chapter": "第18章 先锋派的艺术与文学",
+      "kus": 1,
+      "relations": 0,
+      "line_range": "L46–L46",
+      "doc_id": "world-design-history-ch18",
+      "file": "第18章 先锋派的艺术与文学.md"
+    },
+    {
+      "chapter": "第19章第一次世界大战",
+      "kus": 1,
+      "relations": 0,
+      "line_range": "L79–L79",
+      "doc_id": "world-design-history-ch19",
+      "file": "第19章第一次世界大战.md"
+    },
+    {
+      "chapter": "第20章苏联",
+      "kus": 3,
+      "relations": 1,
+      "line_range": "L105–L289",
+      "doc_id": "world-design-history-ch20",
+      "file": "第20章苏联.md"
+    },
+    {
+      "chapter": "第21章魏玛德国",
+      "kus": 44,
+      "relations": 22,
+      "line_range": "L17–L424",
+      "doc_id": "world-design-history-ch21",
+      "file": "第21章魏玛德国.md"
+    },
+    {
+      "chapter": "第22章法国",
+      "kus": 4,
+      "relations": 0,
+      "line_range": "L9–L235",
+      "doc_id": "world-design-history-ch22",
+      "file": "第22章法国.md"
+    },
+    {
+      "chapter": "第23章英国",
+      "kus": 11,
+      "relations": 4,
+      "line_range": "L7–L161",
+      "doc_id": "world-design-history-ch23",
+      "file": "第23章英国.md"
+    },
+    {
+      "chapter": "第24章西欧与南欧",
+      "kus": 17,
+      "relations": 6,
+      "line_range": "L71–L594",
+      "doc_id": "world-design-history-ch24",
+      "file": "第24章西欧与南欧.md"
+    },
+    {
+      "chapter": "第25章中欧和东欧",
+      "kus": 18,
+      "relations": 2,
+      "line_range": "L19–L582",
+      "doc_id": "world-design-history-ch25",
+      "file": "第25章中欧和东欧.md"
+    },
+    {
+      "chapter": "第26章 斯堪的纳维亚",
+      "kus": 8,
+      "relations": 3,
+      "line_range": "L13–L243",
+      "doc_id": "world-design-history-ch26",
+      "file": "第26章 斯堪的纳维亚.md"
+    },
+    {
+      "chapter": "第27章意大利、德国、苏联和葡萄牙",
+      "kus": 14,
+      "relations": 0,
+      "line_range": "L39–L540",
+      "doc_id": "world-design-history-ch27",
+      "file": "第27章意大利、德国、苏联和葡萄牙.md"
+    }
+  ],
+  "supplementary": [
+    {
+      "name": "4个人附记",
+      "line": "L69",
+      "relations": 1
+    }
+  ]
+}
